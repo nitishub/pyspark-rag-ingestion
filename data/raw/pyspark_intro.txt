@@ -1,0 +1,4 @@
+Apache Spark distributes data processing across a cluster of machines.
+PySpark is the Python API for Spark.
+
+Key concepts include DataFrames, lazy evaluation (transformations build a plan; actions trigger execution), and columnar storage formats like Parquet.

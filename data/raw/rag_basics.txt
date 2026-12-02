@@ -1,0 +1,3 @@
+Retrieval-Augmented Generation (RAG)   combines an LLM with an external knowledge base.
+
+Instead of relying only on weights learned during training, the system retrieves relevant document chunks at query time and injects them into the prompt.   This reduces hallucinations and keeps answers grounded in up-to-date data.
