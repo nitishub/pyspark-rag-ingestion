@@ -1,0 +1,16 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Generated pipeline outputs (we will regenerate these)
+data/silver/
+data/gold/
+
+# Spark metadata/warehouse artifacts if created locally
+spark-warehouse/
+metastore_db/
+derby.log
