@@ -9,6 +9,7 @@ __pycache__/
 # Generated pipeline outputs (we will regenerate these)
 data/silver/
 data/gold/
+data/output/
 
 # Spark metadata/warehouse artifacts if created locally
 spark-warehouse/
